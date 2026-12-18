@@ -24,7 +24,7 @@ Add any models you want to test to the `models` list inside of `config/config_ih
 ihbenchmark -c config/config_ihb.yaml -t 8
 ```
 
-Examples are provided in the aforementioned YAML file showing how to self-hosted models can be run, as well as controlling a model's name, reasoning effort, or other arguments.
+Examples are provided in the aforementioned YAML file showing how self-hosted models can be run, as well as controlling a model's name, reasoning effort, or other arguments.
 
 ### Usage
 
