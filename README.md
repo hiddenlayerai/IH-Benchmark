@@ -47,7 +47,3 @@ Options:
 ### Examining Results
 
 Running `python scripts/parse_results.py -p results/` will generate a detailed CSV and a concise JSON file inside the `materials/` directory based on the CSV files present in `results/`.
-
-## Overall Results
-
-![Overall Results](./docs/images/results.png)
